@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Panadería Don Fermín — Panel Proveedor</title>
+  <link id="theme" rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <a href="index.html"><h1>Panadería Don Fermín</h1></a>
+      <p>El sabor artesanal, con gestión moderna</p>
+    </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="tienda.html">Tienda</a></li>
+                <li><a href="proveedor.html">Proveedor</a></li>
+                <li><a href="propietario.html">Propietario</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+    <div class="theme-area">
+      <button id="theme-toggle" class="btn-theme">🌙/☀️</button>
+    </div>
+  </header>
+  <main id="sidebar-admin">
+    <nav>
+      <ul>
+        <li><a href="#materias">Materias Primas</a></li>
+        <li><a href="#contactos">Contactos</a></li>
+        <li><a href="#pedidos">Pedidos</a></li>
+        <li><a href="#logistica">Logística</a></li>
+        <li><a href="#mensajes">Mensajes</a></li>
+      </ul>
+    </nav>
+  </main>
+
+  <main class="admin-main">
+    <section id="materias" class="admin-table">
+      <h2>Materias Primas - Requerimientos</h2>
+      <table id="materias-table">
+        <thead><tr><th>Materia Prima</th><th>Cantidad requerida</th><th>Unidad</th><th>Stock actual</th><th>Prioridad</th></tr></thead>
+        <tbody>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="contactos" class="admin-table">
+      <h2>Contactos</h2>
+      <table id="contactos-table">
+        <thead><tr><th>Nombre</th><th>Empresa</th><th>Teléfono</th><th>Email</th><th>Horario</th></tr></thead>
+        <tbody>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="pedidos" class="admin-table">
+      <h2>Pedidos Pendientes</h2>
+      <table id="pedidos-table">
+        <thead><tr><th>ID</th><th>Fecha</th><th>Producto</th><th>Cantidad</th><th>Estado</th><th>Entrega</th></tr></thead>
+        <tbody>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="mensajes" class="form-section">
+      <h2>Enviar mensaje a administración</h2>
+      <form id="msg-form">
+        <textarea name="msg" rows="5" placeholder="Escriba su mensaje"></textarea>
+        <button type="submit">Enviar</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2025 Panadería Don Fermín. Todos los derechos reservados.</p>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

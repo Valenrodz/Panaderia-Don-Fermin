@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Panadería Don Fermín — Panel Propietario</title>
+  <link id="theme" rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <a href="index.html"><h1>Panadería Don Fermín</h1></a>
+      <p>El sabor artesanal, con gestión moderna</p>
+    </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="tienda.html">Tienda</a></li>
+                <li><a href="proveedor.html">Proveedor</a></li>
+                <li><a href="propietario.html">Propietario</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+    <div class="theme-area">
+      <button id="theme-toggle" class="btn-theme">🌙/☀️</button>
+    </div>
+  </header>
+
+  <main id="sidebar-admin">
+    <nav>
+      <ul>
+        <li><a href="#resumen">Resumen</a></li>
+        <li><a href="#productos">Productos</a></li>
+        <li><a href="#nuevo">Agregar producto</a></li>
+        <li><a href="#contacto">Información</a></li>
+      </ul>
+    </nav>
+  </main>
+
+  <main class="admin-main">
+    <section id="resumen" class="cards">
+      <div class="card"><h3>Total productos</h3><p id="total-products">0</p></div>
+      <div class="card"><h3>Stock promedio</h3><p id="avg-stock">0</p></div>
+      <div class="card"><h3>Promociones</h3><p id="promos">0</p></div>
+      <div class="card bad"><h3>Stock bajo</h3><p id="low-stock">0</p></div>
+    </section>
+
+    <section id="productos" class="admin-table">
+      <h2>Productos</h2>
+      <table id="admin-products-table">
+        <thead>
+          <tr><th>Imagen</th><th>Nombre</th><th>Precio</th><th>Stock</th><th>Editar</th><th>Acciones</th></tr>
+        </thead>
+        <tbody>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="nuevo" class="form-section">
+      <h2>Agregar nuevo producto</h2>
+      <form id="new-product-form">
+        <input name="name" type="text" placeholder="Nombre del producto" required>
+        <input name="price" type="number" placeholder="Precio" required>
+        <input name="stock" type="number" placeholder="Stock inicial" required>
+        <select name="category" required>
+          <option value="" disabled selected>Categoría</option>
+          <option value="facturas">Facturas</option>
+          <option value="panes">Panes</option>
+          <option value="galletas">Galletas</option>
+          <option value="bombones">Bombones</option>
+        </select>
+        <input name="image" type="text" placeholder="Ruta imagen (img/...)">
+        <button type="submit">Agregar producto</button>
+      </form>
+    </section>
+
+    <section id="contacto" class="info-section">
+      <h2>Información del establecimiento</h2>
+      <p>Dirección: Calle Ficticia 123</p>
+      <p>Teléfono: +54 9 11 1234-5678</p>
+      <p>Horario: Lunes a Sábado 7:00 - 20:00</p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2025 Panadería Don Fermín. Todos los derechos reservados.</p>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
